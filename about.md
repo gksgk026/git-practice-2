@@ -1,7 +1,7 @@
-#git practice
+# git practice
 My first Git repository, created while learning git for ESD
 
-##what I have done
+## what I have done
 - created repo on github
 - cloned it
 - created .gitignore and commited it
